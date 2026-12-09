@@ -1,0 +1,86 @@
+import type {Book} from '../types/library';
+
+export const INITIAL_BOOKS: Book[] = [
+  {
+    id: 'bk-civic-memory',
+    title: 'The Architecture of Civic Memory',
+    author: 'Eleanor Vance',
+    genre: 'Architecture',
+    isbn: '978-0-300-18922-3',
+    totalCopies: 4,
+    availableCopies: 3,
+    publicationYear: 2021,
+    coverImage: '/src/assets/images/cover_civic_memory_1796804421911.jpg',
+    summary:
+      'A comparative survey of municipal reading rooms, colonnaded stone halls, and daylight engineering across nineteenth- and twentieth-century public libraries.',
+    addedAt: '2026-01-14T09:30:00.000Z',
+  },
+  {
+    id: 'bk-botanical-pacific',
+    title: 'Botanical Lithographs of the Pacific',
+    author: 'Dr. Kenji Takahashi',
+    genre: 'Natural History',
+    isbn: '978-0-691-17420-4',
+    totalCopies: 3,
+    availableCopies: 2,
+    publicationYear: 2018,
+    coverImage: '/src/assets/images/cover_botanical_pacific_1796804422357.jpg',
+    summary:
+      'Annotated plates documenting coastal ferns, bull kelp forests, and intertidal flora surveyed along the North Pacific rim.',
+    addedAt: '2026-01-19T14:15:00.000Z',
+  },
+  {
+    id: 'bk-algorithmic-type',
+    title: 'Foundations of Algorithmic Typography',
+    author: 'Clara Lindqvist',
+    genre: 'Computer Science',
+    isbn: '978-0-262-04511-7',
+    totalCopies: 5,
+    availableCopies: 5,
+    publicationYear: 2024,
+    coverImage: '/src/assets/images/cover_algorithmic_type_1796804421855.jpg',
+    summary:
+      'Mathematical models for optical kerning, fluid grid proportions, and Bezier spline interpolation in modern digital typesetting systems.',
+    addedAt: '2026-02-04T11:00:00.000Z',
+  },
+  {
+    id: 'bk-northern-seas',
+    title: 'Cartography of the Northern Seas',
+    author: 'Henrik Solberg',
+    genre: 'History',
+    isbn: '978-0-198-79432-5',
+    totalCopies: 2,
+    availableCopies: 0,
+    publicationYear: 2015,
+    coverImage: '/src/assets/images/cover_northern_seas_1796804421837.jpg',
+    summary:
+      'Copperplate hydrographic charts and navigators’ journals tracing Arctic archipelago currents from 1640 to 1890.',
+    addedAt: '2026-02-12T16:45:00.000Z',
+  },
+  {
+    id: 'bk-civic-letters',
+    title: 'On Measure, Proportion, and Public Letters',
+    author: 'Marcus Halvorsen',
+    genre: 'Art & Design',
+    isbn: '978-0-500-29460-4',
+    totalCopies: 3,
+    availableCopies: 1,
+    publicationYear: 2019,
+    summary:
+      'Essays on stone-carved inscriptions, bookbinding geometry, and readable line lengths in institutional print archives.',
+    addedAt: '2026-02-22T10:20:00.000Z',
+  },
+  {
+    id: 'bk-epistemology-index',
+    title: 'The Classification of Empirical Knowledge',
+    author: 'Dr. Miriam Al-Mansoor',
+    genre: 'Philosophy',
+    isbn: '978-0-143-12755-0',
+    totalCopies: 4,
+    availableCopies: 4,
+    publicationYear: 2022,
+    summary:
+      'Historical inquiry into subject taxonomies, union catalogs, and cross-referenced archival indexing before machine search.',
+    addedAt: '2026-03-03T08:10:00.000Z',
+  },
+];
